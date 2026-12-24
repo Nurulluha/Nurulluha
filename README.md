@@ -1,6 +1,6 @@
 ### Hi there, I'm Nurul Luha 👋
 
-I am a **Software Engineering & Business Information Systems undergraduate** in Colombo, Sri Lanka, actively seeking a **Quality Assurance (QA) Internship** (Hybrid / Remote). I enjoy breaking software through structured testing, documenting clear defect reports, and writing clean Python and SQL validation scripts.
+I am a **Software Engineering & Business Information Systems undergraduate** in Colombo, Sri Lanka. I enjoy breaking software through structured testing, documenting clear defect reports, and writing clean Python and SQL validation scripts.
 
 ---
 
